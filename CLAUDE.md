@@ -150,5 +150,12 @@ point the Databricks App's source at that subfolder so it picks up `mcp_server/a
 - `check_live.py`'s MCP handshake has only been run against a local server; it has not been run
   against a deployed Databricks App, since that requires OAuth the script doesn't implement.
   Verify the deployed app through the AI Gateway registration UI instead (see "Deploying" above).
-- The Agent Bricks conversation transcript in `docs/demo/` is not yet filled in -- it requires a
-  deployed agent in the workspace, which is outside what this repo's automated checks can reach.
+- **`day_offset` solves "the agent doesn't know today's date" but not "the agent doesn't know
+  today's day-of-week."** Discovered via the real Agent Bricks transcript in `docs/demo/README.md`
+  (see "Discovered during testing"): asked "should I bring a jacket to Austin this weekend?" on a
+  Saturday, the agent picked `day_offset=2, day_offset_end=3` (Monday/Tuesday) instead of `0, 1`
+  (today + tomorrow), because nothing in the tool responses tells it which day of the week
+  `day_offset=0` actually is. The answer was still substantively correct by coincidence, not by
+  correct reasoning. Not fixed for this submission -- the fix would be adding a `weekday` field
+  to each entry in `open_meteo.normalize_daily()`'s output and a line in the system prompt telling
+  the agent to read it before mapping relative terms ("this weekend," "next Friday") to an offset.

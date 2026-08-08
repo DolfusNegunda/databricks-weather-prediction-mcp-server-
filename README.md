@@ -159,12 +159,13 @@ Same Git-folder-to-Databricks-Apps pattern as every app in this workspace, and t
 
 ## Demo
 
-[docs/demo/](docs/demo/) -- three natural-language questions with real MCP tool-call traces
-captured against the running server (real Open-Meteo data, 2026-08-08): a straightforward
+[docs/demo/](docs/demo/) -- three natural-language questions, in two forms: direct MCP tool-call
+traces against the running server, and the real Agent Bricks conversation transcript against the
+deployed agent (`mcp-weather-forcaster`, Meta Llama 3.3 70B Instruct). Covers a straightforward
 forecast question, the derived-judgment tool giving a non-obvious answer (heat, not jacket, for
-Austin in August), and the ambiguity guardrail (Springfield). The actual Agent Bricks chat
-transcript for the same three questions is the one deliverable that needs a live, deployed agent
--- see that folder's README for the split.
+Austin in August), and the ambiguity guardrail (Springfield, including a correct multi-turn
+follow-up once the user picks a candidate). The transcript also surfaced a real limitation --
+see [CLAUDE.md](CLAUDE.md)'s "Known gaps" for the day-of-week issue found in the Austin question.
 
 ## Out of scope
 
