@@ -1,0 +1,22 @@
+# ---------------------------------------------------------------------------
+# Databricks Apps configuration for the weather-forecast MCP server.
+#
+# Unlike the other three apps in this workspace, this one needs no Lakebase
+# connection and no Databricks secret at all: Open-Meteo's forecast and
+# geocoding APIs are keyless. There is nothing here to keep out of git.
+# ---------------------------------------------------------------------------
+
+command:
+  - "python"
+  - "weather_mcp_server.py"
+
+resources:
+  - name: requirements
+    source:
+      path: ./requirements.txt
+
+env:
+  # Descriptive User-Agent sent on every Open-Meteo request. Not required by
+  # Open-Meteo (unlike NWS, which 403s a generic UA), but good citizenship.
+  - name: OPEN_METEO_USER_AGENT
+    value: "lakebase-weather-mcp (bootcamp homework; contact via github.com/DolfusNegunda)"

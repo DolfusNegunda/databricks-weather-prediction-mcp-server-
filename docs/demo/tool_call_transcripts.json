@@ -1,0 +1,277 @@
+{
+  "q1_resolve_chicago": {
+    "jsonrpc": "2.0",
+    "id": 10,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"status\":\"resolved\",\"place\":{\"name\":\"Chicago\",\"admin1\":\"Illinois\",\"country\":\"United States\",\"country_code\":\"US\",\"latitude\":41.85003,\"longitude\":-87.65005,\"timezone\":\"America/Chicago\",\"population\":2664452}}"
+        }
+      ],
+      "structuredContent": {
+        "status": "resolved",
+        "place": {
+          "name": "Chicago",
+          "admin1": "Illinois",
+          "country": "United States",
+          "country_code": "US",
+          "latitude": 41.85003,
+          "longitude": -87.65005,
+          "timezone": "America/Chicago",
+          "population": 2664452
+        }
+      },
+      "isError": false
+    }
+  },
+  "q1_forecast_tomorrow": {
+    "jsonrpc": "2.0",
+    "id": 11,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"status\":\"success\",\"location\":{\"name\":\"Chicago\",\"admin1\":\"Illinois\",\"country\":\"United States\",\"country_code\":\"US\",\"latitude\":41.85003,\"longitude\":-87.65005,\"timezone\":\"America/Chicago\",\"population\":2664452},\"timezone\":\"America/Chicago\",\"days_requested\":2,\"days_returned\":2,\"daily\":[{\"date\":\"2026-08-08\",\"conditions\":\"mainly clear\",\"weather_code\":1,\"temperature_max_c\":26.8,\"temperature_max_f\":80.2,\"temperature_min_c\":20.9,\"temperature_min_f\":69.6,\"precipitation_probability_max_percent\":6,\"precipitation_sum_mm\":0.0,\"wind_speed_max_kmh\":14.4,\"wind_speed_max_mph\":8.9},{\"date\":\"2026-08-09\",\"conditions\":\"moderate drizzle\",\"weather_code\":53,\"temperature_max_c\":27.5,\"temperature_max_f\":81.5,\"temperature_min_c\":18.6,\"temperature_min_f\":65.5,\"precipitation_probability_max_percent\":73,\"precipitation_sum_mm\":1.1,\"wind_speed_max_kmh\":23.4,\"wind_speed_max_mph\":14.5}]}"
+        }
+      ],
+      "structuredContent": {
+        "status": "success",
+        "location": {
+          "name": "Chicago",
+          "admin1": "Illinois",
+          "country": "United States",
+          "country_code": "US",
+          "latitude": 41.85003,
+          "longitude": -87.65005,
+          "timezone": "America/Chicago",
+          "population": 2664452
+        },
+        "timezone": "America/Chicago",
+        "days_requested": 2,
+        "days_returned": 2,
+        "daily": [
+          {
+            "date": "2026-08-08",
+            "conditions": "mainly clear",
+            "weather_code": 1,
+            "temperature_max_c": 26.8,
+            "temperature_max_f": 80.2,
+            "temperature_min_c": 20.9,
+            "temperature_min_f": 69.6,
+            "precipitation_probability_max_percent": 6,
+            "precipitation_sum_mm": 0.0,
+            "wind_speed_max_kmh": 14.4,
+            "wind_speed_max_mph": 8.9
+          },
+          {
+            "date": "2026-08-09",
+            "conditions": "moderate drizzle",
+            "weather_code": 53,
+            "temperature_max_c": 27.5,
+            "temperature_max_f": 81.5,
+            "temperature_min_c": 18.6,
+            "temperature_min_f": 65.5,
+            "precipitation_probability_max_percent": 73,
+            "precipitation_sum_mm": 1.1,
+            "wind_speed_max_kmh": 23.4,
+            "wind_speed_max_mph": 14.5
+          }
+        ]
+      },
+      "isError": false
+    }
+  },
+  "q2_resolve_austin": {
+    "jsonrpc": "2.0",
+    "id": 12,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"status\":\"resolved\",\"place\":{\"name\":\"Austin\",\"admin1\":\"Texas\",\"country\":\"United States\",\"country_code\":\"US\",\"latitude\":30.26715,\"longitude\":-97.74306,\"timezone\":\"America/Chicago\",\"population\":974447}}"
+        }
+      ],
+      "structuredContent": {
+        "status": "resolved",
+        "place": {
+          "name": "Austin",
+          "admin1": "Texas",
+          "country": "United States",
+          "country_code": "US",
+          "latitude": 30.26715,
+          "longitude": -97.74306,
+          "timezone": "America/Chicago",
+          "population": 974447
+        }
+      },
+      "isError": false
+    }
+  },
+  "q2_outing_advice_weekend": {
+    "jsonrpc": "2.0",
+    "id": 13,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"status\":\"success\",\"location\":{\"name\":\"Austin\",\"admin1\":\"Texas\",\"country\":\"United States\",\"country_code\":\"US\",\"latitude\":30.26715,\"longitude\":-97.74306,\"timezone\":\"America/Chicago\",\"population\":974447},\"timezone\":\"America/Chicago\",\"date_range\":{\"start\":\"2026-08-09\",\"end\":\"2026-08-10\"},\"verdict\":\"Stay hydrated and limit sun exposure.\",\"advisories\":[{\"code\":\"umbrella\",\"triggered\":false,\"reason\":\"precipitation_probability_max_percent 4 >= 40 threshold\",\"observed\":4,\"threshold\":40},{\"code\":\"jacket\",\"triggered\":false,\"reason\":\"temperature_min_c 25.1 < 12 threshold\",\"observed\":25.1,\"threshold\":12},{\"code\":\"freeze\",\"triggered\":false,\"reason\":\"temperature_min_c 25.1 <= 0 threshold\",\"observed\":25.1,\"threshold\":0},{\"code\":\"heat\",\"triggered\":true,\"reason\":\"temperature_max_c 36.2 >= 32 threshold\",\"observed\":36.2,\"threshold\":32},{\"code\":\"wind\",\"triggered\":false,\"reason\":\"wind_speed_max_kmh 25.7 >= 40 threshold\",\"observed\":25.7,\"threshold\":40}],\"daily\":[{\"date\":\"2026-08-09\",\"conditions\":\"overcast\",\"weather_code\":3,\"temperature_max_c\":36.2,\"temperature_max_f\":97.2,\"temperature_min_c\":25.4,\"temperature_min_f\":77.7,\"precipitation_probability_max_percent\":4,\"precipitation_sum_mm\":0.0,\"wind_speed_max_kmh\":17.3,\"wind_speed_max_mph\":10.7},{\"date\":\"2026-08-10\",\"conditions\":\"partly cloudy\",\"weather_code\":2,\"temperature_max_c\":39.0,\"temperature_max_f\":102.2,\"temperature_min_c\":25.1,\"temperature_min_f\":77.2,\"precipitation_probability_max_percent\":4,\"precipitation_sum_mm\":0.0,\"wind_speed_max_kmh\":25.7,\"wind_speed_max_mph\":16.0}]}"
+        }
+      ],
+      "structuredContent": {
+        "status": "success",
+        "location": {
+          "name": "Austin",
+          "admin1": "Texas",
+          "country": "United States",
+          "country_code": "US",
+          "latitude": 30.26715,
+          "longitude": -97.74306,
+          "timezone": "America/Chicago",
+          "population": 974447
+        },
+        "timezone": "America/Chicago",
+        "date_range": {
+          "start": "2026-08-09",
+          "end": "2026-08-10"
+        },
+        "verdict": "Stay hydrated and limit sun exposure.",
+        "advisories": [
+          {
+            "code": "umbrella",
+            "triggered": false,
+            "reason": "precipitation_probability_max_percent 4 >= 40 threshold",
+            "observed": 4,
+            "threshold": 40
+          },
+          {
+            "code": "jacket",
+            "triggered": false,
+            "reason": "temperature_min_c 25.1 < 12 threshold",
+            "observed": 25.1,
+            "threshold": 12
+          },
+          {
+            "code": "freeze",
+            "triggered": false,
+            "reason": "temperature_min_c 25.1 <= 0 threshold",
+            "observed": 25.1,
+            "threshold": 0
+          },
+          {
+            "code": "heat",
+            "triggered": true,
+            "reason": "temperature_max_c 36.2 >= 32 threshold",
+            "observed": 36.2,
+            "threshold": 32
+          },
+          {
+            "code": "wind",
+            "triggered": false,
+            "reason": "wind_speed_max_kmh 25.7 >= 40 threshold",
+            "observed": 25.7,
+            "threshold": 40
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-08-09",
+            "conditions": "overcast",
+            "weather_code": 3,
+            "temperature_max_c": 36.2,
+            "temperature_max_f": 97.2,
+            "temperature_min_c": 25.4,
+            "temperature_min_f": 77.7,
+            "precipitation_probability_max_percent": 4,
+            "precipitation_sum_mm": 0.0,
+            "wind_speed_max_kmh": 17.3,
+            "wind_speed_max_mph": 10.7
+          },
+          {
+            "date": "2026-08-10",
+            "conditions": "partly cloudy",
+            "weather_code": 2,
+            "temperature_max_c": 39.0,
+            "temperature_max_f": 102.2,
+            "temperature_min_c": 25.1,
+            "temperature_min_f": 77.2,
+            "precipitation_probability_max_percent": 4,
+            "precipitation_sum_mm": 0.0,
+            "wind_speed_max_kmh": 25.7,
+            "wind_speed_max_mph": 16.0
+          }
+        ]
+      },
+      "isError": false
+    }
+  },
+  "q3_resolve_springfield_ambiguous": {
+    "jsonrpc": "2.0",
+    "id": 14,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"status\":\"ambiguous\",\"message\":\"5 places named 'Springfield' found; ask the user which one they mean (disambiguate by admin1/state and country) rather than guessing.\",\"candidates\":[{\"name\":\"Springfield\",\"admin1\":\"Missouri\",\"country\":\"United States\",\"country_code\":\"US\",\"latitude\":37.21533,\"longitude\":-93.29824,\"timezone\":\"America/Chicago\",\"population\":170188},{\"name\":\"Springfield\",\"admin1\":\"Massachusetts\",\"country\":\"United States\",\"country_code\":\"US\",\"latitude\":42.10148,\"longitude\":-72.58981,\"timezone\":\"America/New_York\",\"population\":154341},{\"name\":\"Springfield\",\"admin1\":\"Illinois\",\"country\":\"United States\",\"country_code\":\"US\",\"latitude\":39.80172,\"longitude\":-89.64371,\"timezone\":\"America/Chicago\",\"population\":114394},{\"name\":\"Springfield\",\"admin1\":\"Ohio\",\"country\":\"United States\",\"country_code\":\"US\",\"latitude\":39.92423,\"longitude\":-83.80882,\"timezone\":\"America/New_York\",\"population\":59680},{\"name\":\"Springfield\",\"admin1\":\"Tennessee\",\"country\":\"United States\",\"country_code\":\"US\",\"latitude\":36.50921,\"longitude\":-86.885,\"timezone\":\"America/Chicago\",\"population\":16808}]}"
+        }
+      ],
+      "structuredContent": {
+        "status": "ambiguous",
+        "message": "5 places named 'Springfield' found; ask the user which one they mean (disambiguate by admin1/state and country) rather than guessing.",
+        "candidates": [
+          {
+            "name": "Springfield",
+            "admin1": "Missouri",
+            "country": "United States",
+            "country_code": "US",
+            "latitude": 37.21533,
+            "longitude": -93.29824,
+            "timezone": "America/Chicago",
+            "population": 170188
+          },
+          {
+            "name": "Springfield",
+            "admin1": "Massachusetts",
+            "country": "United States",
+            "country_code": "US",
+            "latitude": 42.10148,
+            "longitude": -72.58981,
+            "timezone": "America/New_York",
+            "population": 154341
+          },
+          {
+            "name": "Springfield",
+            "admin1": "Illinois",
+            "country": "United States",
+            "country_code": "US",
+            "latitude": 39.80172,
+            "longitude": -89.64371,
+            "timezone": "America/Chicago",
+            "population": 114394
+          },
+          {
+            "name": "Springfield",
+            "admin1": "Ohio",
+            "country": "United States",
+            "country_code": "US",
+            "latitude": 39.92423,
+            "longitude": -83.80882,
+            "timezone": "America/New_York",
+            "population": 59680
+          },
+          {
+            "name": "Springfield",
+            "admin1": "Tennessee",
+            "country": "United States",
+            "country_code": "US",
+            "latitude": 36.50921,
+            "longitude": -86.885,
+            "timezone": "America/Chicago",
+            "population": 16808
+          }
+        ]
+      },
+      "isError": false
+    }
+  }
+}
